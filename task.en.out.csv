@@ -1,0 +1,257 @@
+task_id|question|answer|reference|id
+1|If someone stole my belongings, can I go to the public security or court to request their arrest and prosecution?|"Based on the provided legal texts, the procedures for arrest and prosecution are handled by specific state organs rather than being directly requested by individuals. Here is how the process works according to the text:
+
+1. **Regarding Arrest:** The text specifies that the **public security organ** is responsible for requesting approval for an arrest, and the **People's Procuratorate** is responsible for reviewing and approving it. The text does not state that an individual can directly request an arrest from the court or procuratorate. 
+2. **Regarding Prosecution:** The text mentions that when it is necessary to initiate a public prosecution, the **People's Procuratorate** and the **People's Court** shall handle the matter in accordance with the law.
+
+**Conclusion:**
+If someone stole your belongings, you cannot directly go to the court or procuratorate to demand their arrest and prosecution. Instead, you should report the theft to the **public security organ** (the police). 
+
+The public security organ will investigate the case. If they believe the suspect should be arrested, they will request approval from the People's Procuratorate. Once the investigation is complete, the public security organ will transfer the case to the People's Procuratorate for examination and prosecution, which will then be handled by the judicial system according to the law."|"The People's Procuratorate handles cases of reviewing and approving arrests. If it is found that a suspect should be arrested but the public security organ has not requested approval for the arrest, the People's Procuratorate should recommend the public security organ to request approval for the arrest. If the public security organ still does not request approval for the arrest, or if their reasons for not requesting approval cannot stand, the People's Procuratorate can directly make an arrest decision and deliver it to the public security organ for execution.	The translation of the Chinese text is as follows:
+
+""Offenders who are proposed for revocation of probation or parole may flee or pose a social danger. When the community correction agency proposes revocation of probation or parole and requests the People's Court to decide on their arrest, the People's Court shall make a decision on whether to arrest them within forty-eight hours. If an arrest is decided, it shall be executed by the public security organ. The detention period after the arrest shall not exceed thirty days.""	Public security organs that request a review of non-prosecution decisions shall have their requests reviewed by the superior people's procuratorate. Within thirty days of receiving the request for review opinion, and with the approval of the chief prosecutor, the superior people's procuratorate shall make a review decision and notify the public security organs and lower-level people's procuratorates that requested the review. If the review determines that the non-prosecution decision made by the lower-level people's procuratorate is incorrect, the superior people's procuratorate shall instruct the lower-level people's procuratorate to correct the decision, or revoke/modify the non-prosecution decision made by the lower-level people's procuratorate.	For crimes that obstruct the management of national (border) borders across regions, if they meet the requirements for joint handling, local public security organs shall file and investigate cases together in accordance with laws and relevant regulations. If it is necessary to request approval for arrest, transfer for examination and prosecution, or to initiate public prosecution, the local people's procuratorate and people's court at the same level as the public security organ shall handle them in accordance with the law.	Personnel who should be avoided, if I do not avoid them on my own initiative, and if the parties concerned or their legal representatives do not apply for their avoidance, the chief procurator or the procuratorate committee shall decide on their avoidance."|29109,27210,26049,30668,28814
+3|What is the threshold for being convicted of theft? How much do you have to steal to be arrested?|"Based on the Chinese laws provided in the text, **there is no specific monetary threshold or amount mentioned for being convicted of theft or for being arrested.** 
+
+The provided text focuses on procedural rules and aggravating circumstances rather than defining the baseline monetary thresholds for theft. Here is what the text *does* say regarding these topics:
+
+*   **Regarding conviction for theft:** The text mentions circumstances where theft escalates to other crimes. For example, if violence is used or threatened on the spot to shelter stolen goods, resist arrest, or destroy evidence, the crime is punished as robbery (Article 263). It also addresses scenarios where theft causes property damage. The text explicitly notes that ""when the act of theft does not constitute a crime but damaging the property constitutes another crime,"" implying a threshold exists, but it does not state what that threshold is.
+*   **Regarding arrests:** The text outlines the procedures the People's Procuratorate and supervisory departments follow when a suspect ""should be arrested"" but the public security or investigating departments have not requested it. However, it does not define the specific criteria or the amount stolen that triggers an arrest.
+
+*(Note: While the provided text does not contain this information, actual Chinese Criminal Law sets the general threshold for criminal theft at a value between 1,000 and 3,000 RMB, though this exact amount varies by province. To be arrested, a suspect generally only needs to be suspected of committing a crime that meets this threshold, or be a flight risk/danger to society.)*"|"For crimes of theft, fraud, or robbery, if violence is used on the spot or threatened with violence to shelter stolen goods, resist arrest, or destroy evidence, they shall be convicted and punished according to the provisions of Article 263 of this Law.	The People's Procuratorate handles cases of reviewing and approving arrests. If it is found that a suspect should be arrested but the public security organ has not requested approval for the arrest, the People's Procuratorate should recommend the public security organ to request approval for the arrest. If the public security organ still does not request approval for the arrest, or if their reasons for not requesting approval cannot stand, the People's Procuratorate can directly make an arrest decision and deliver it to the public security organ for execution.	For suspects who should be arrested but have not been transferred for arrest review by the investigating department, the supervisory department of investigation should propose to the investigating department to transfer the suspects for arrest review. If the proposal is not accepted, the supervisory department of investigation may request the chief procurator to submit the decision to the procuratorial committee.	Theft of public or private property and causing damage to the property shall be handled according to the following provisions:
+
+(1) If destructive means are used to steal public or private property, resulting in damage to other property, the theft shall be punished more severely. If it concurrently constitutes theft and another crime, the more serious offense shall be punished more severely.
+
+(2) After committing theft, intentionally damaging other property to conceal the crime or for revenge, etc., constitutes multiple crimes of theft and the other offense, which shall be punished accordingly.
+
+(3) When the act of theft does not constitute a crime but damaging the property constitutes another crime, punishment shall be imposed for the other crime.	Here is the translation of the Chinese text:
+
+""Several attached drawings of inventions or utility models should be numbered in the sequence of 'Figure 1, Figure 2, ...'.
+
+Symbols for drawings that are not mentioned in the textual part of the invention or utility model description should not appear in the drawings, and symbols for drawings that do not appear in the drawings should not be mentioned in the textual part of the description. Symbols for drawings representing the same component in the application documents should be consistent.
+
+Except for necessary words, drawings should not contain any other annotations.""
+
+If you have any more text you need translated or any other questions, feel free to ask!"|55142,29109,29134,30784,53314
+4|Will a minor be arrested for stealing someone else's property?|"Based on the provided text, there is no information to determine whether a minor will be arrested for stealing someone else's property. 
+
+The laws you provided do not address theft or the specific handling of minors who commit theft. The text only covers the following topics:
+* Prohibitions on selling tobacco, alcohol, and lottery tickets to minors.
+* Penalties for using forged or altered identification cards.
+* Procedures for the People's Procuratorate regarding the review and approval of arrests (but it does not specify the crimes or the age of the suspects).
+* Consent requirements for using someone's name or likeness in advertisements.
+* Liability for unauthorized use of someone else's motor vehicle causing an accident."|"Around schools and kindergartens, it is forbidden to set up sales points for tobacco, alcohol, or lottery tickets. It is prohibited to sell tobacco, alcohol, or lottery tickets to minors or to pay out lottery prizes to minors. Operators of tobacco, alcohol, and lottery businesses must prominently display signs indicating that they do not sell these products to minors. If it is difficult to determine whether someone is a minor, they should be asked to show their identification.
+
+Smoking and drinking alcohol are prohibited in schools, kindergartens, and other public places where minors gather.	Anyone who commits any of the following acts shall be fined from 200 yuan to 1,000 yuan by the public security organs, or detained for up to ten days, and shall be confiscated of the illegal gains if any:
+
+(1) Using someone else's resident identity card or using a fraudulently obtained resident identity card;
+
+(2) Purchasing, selling, or using forged or altered resident identity cards.
+
+Forged or altered resident identity cards and fraudulently obtained resident identity cards shall be confiscated by the public security organs.	The People's Procuratorate handles cases of reviewing and approving arrests. If it is found that a suspect should be arrested but the public security organ has not requested approval for the arrest, the People's Procuratorate should recommend the public security organ to request approval for the arrest. If the public security organ still does not request approval for the arrest, or if their reasons for not requesting approval cannot stand, the People's Procuratorate can directly make an arrest decision and deliver it to the public security organ for execution.	Advertisers or advertising operators who use someone else's name or likeness in advertisements must obtain their written consent beforehand; if using the name or likeness of a person without civil capacity or with restricted civil capacity, they must obtain written consent from their legal guardian beforehand.	Without permission, driving someone else's motor vehicle and causing a traffic accident resulting in damages, the responsibility lies with the user of the motor vehicle for compensation. If the owner or manager of the motor vehicle is at fault for the occurrence of the damage, they shall bear corresponding liability for compensation, except where otherwise stipulated in this chapter."|13270,2558,29109,7678,1162
+8|Is stealing items from someone else's game account considered theft?|"Based on the provided Chinese laws, theft is defined broadly as the ""theft of public or private property."" 
+
+While the provided texts do not explicitly mention ""game accounts"" or ""virtual items,"" stealing items from someone else's game account generally falls under the category of taking another person's private property (virtual property). Therefore, it would be considered theft. 
+
+Under the provided Criminal Law provisions, the specific punishment for this act would depend on the monetary value of the stolen items and the circumstances of the theft (such as whether it is repeated theft), with penalties ranging from fines and detention to imprisonment."|"Advertisers or advertising operators who use someone else's name or likeness in advertisements must obtain their written consent beforehand; if using the name or likeness of a person without civil capacity or with restricted civil capacity, they must obtain written consent from their legal guardian beforehand.	Falsifying the origin of products, forging or using someone else's factory name or address, forging or using certification marks or other quality marks, shall be ordered to correct the behavior, confiscate the illegally produced or sold products, and impose a fine of an amount equivalent to or less than the value of the goods produced or sold illegally. If there are illegal gains, they shall be confiscated; in serious cases, the business license shall be revoked.	Anyone who commits any of the following acts shall be fined from 200 yuan to 1,000 yuan by the public security organs, or detained for up to ten days, and shall be confiscated of the illegal gains if any:
+
+(1) Using someone else's resident identity card or using a fraudulently obtained resident identity card;
+
+(2) Purchasing, selling, or using forged or altered resident identity cards.
+
+Forged or altered resident identity cards and fraudulently obtained resident identity cards shall be confiscated by the public security organs.	Theft of public or private property, under one of the circumstances specified in Article 2, Items 3 to 8 of this interpretation, or theft by breaking into a residence or carrying a weapon, with an amount reaching ""a large amount"" or ""an especially large amount"" as defined in Article 1 of this interpretation by 50%, may be respectively determined to constitute ""other serious circumstances"" or ""particularly serious circumstances"" as stipulated in Article 264 of the Criminal Law.	Theft of public or private property, in large amounts, or repeated theft, burglary, theft with weapons, or pickpocketing, shall be punished with imprisonment for less than three years, detention, or surveillance, and may also be fined; for theft involving a huge amount or other serious circumstances, the punishment is imprisonment for three to ten years, plus a fine; for theft involving an extremely large amount or particularly serious circumstances, the punishment is imprisonment for more than ten years or life imprisonment, plus a fine or confiscation of property."|7678,16830,2558,30779,55137
+9|Is stealing a manhole cover a crime?|"Based on the Chinese laws provided in your prompt, there is no mention of stealing a manhole cover. The provided texts only cover trademark infringement, the sealing of juvenile criminal records, the aggregation of fines and property confiscation, the revocation of suspended sentences, and bribery in the form of gambling. Therefore, the given information alone does not answer the question.
+
+However, looking outside the provided text to actual Chinese law, **yes, stealing a manhole cover is indeed a crime.** Depending on the specific circumstances and the location of the theft, it can be prosecuted under various charges in the Chinese Criminal Law, such as:
+*   **The Crime of Theft:** If the primary intent is to steal property (e.g., selling the metal for scrap).
+*   **The Crime of Sabotaging Transportation Facilities:** If the manhole cover is on a road and its removal could cause traffic accidents.
+*   **The Crime of Endangering Public Security by Dangerous Means:** If removing the manhole cover poses a significant threat to the lives and safety of the general public (e.g., causing pedestrians or vehicles to fall into deep shafts). 
+
+In Chinese judicial practice, stealing manhole covers is treated as a serious offense due to the severe threat it poses to public safety."|"Using a trademark that is identical to a registered trademark on the same kind of goods without permission from the trademark registrant constitutes a crime. Apart from compensating the infringed party for losses, criminal liability shall be pursued according to law.
+
+Counterfeiting or unauthorized manufacturing of another person's registered trademark identifier, or selling counterfeit or unauthorized manufactured registered trademark identifiers, constitutes a crime. Apart from compensating the infringed party for losses, criminal liability shall be pursued according to law.
+
+Selling goods knowing they bear counterfeit registered trademarks constitutes a crime. Apart from compensating the infringed party for losses, criminal liability shall be pursued according to law.	When a juvenile commits a crime and is under the age of eighteen at the time, and is sentenced to less than five years of fixed-term imprisonment, the public security organs shall seal the juvenile's criminal record based on the effective judgment of the people's court.
+
+Once the criminal record is sealed, the public security organs shall not provide it to any other unit or individual, except when judicial organs need it for case handling or relevant units need to query it according to national regulations.
+
+If it is discovered that a juvenile whose criminal record has been sealed committed additional crimes and received a sentence of five years or more of fixed-term imprisonment, the sealing of their criminal record shall be lifted.	According to the law, when a criminal commits multiple crimes and is sentenced to fines for each crime, these fines should be aggregated and the total amount should be enforced.
+
+If a person commits multiple crimes and is simultaneously sentenced to fines and confiscation of property according to law, these penalties should be enforced together. However, if confiscation of all property is also imposed, only the confiscation of property penalty shall be enforced.	A criminal who has been granted a suspended sentence, if commits a new crime during the probationary period or if it is discovered before the sentence is pronounced that there are other crimes that have not been judged, the suspension of the sentence shall be revoked. The new crime or newly discovered crime shall be judged, and the penalties for the previous and subsequent crimes shall be decided according to the provisions of Article 69 of this Law for execution of penalties.
+
+A criminal who has been granted a suspended sentence, if during the probationary period violates laws, administrative regulations, or supervision and management provisions concerning suspended sentences by relevant departments under the State Council, or violates prohibitions in judgments of the People's Court, and the circumstances are serious, the suspension of the sentence shall be revoked and the original sentence shall be executed.	If bribery is committed in the form of gambling or providing funds for gambling to state personnel, it constitutes a crime, and shall be convicted and punished according to the provisions of the Criminal Law on bribery crimes."|10947,20124,28381,54921,24756
+11|If my check is stolen by someone else, can they be arrested?|"Based on the provided Chinese laws, here is the answer to your question:
+
+Yes, the person who stole your check can be arrested, provided they meet the legal criteria of a suspect who ""should be arrested."" 
+
+According to the text:
+1. **Theft is a crime:** The text explicitly mentions ""crimes of theft."" Stealing your check falls under this category.
+2. **Arrest Procedures:** The People's Procuratorate handles cases of reviewing and approving arrests. If the suspect should be arrested but the public security organ has not requested approval for the arrest, the Procuratorate can recommend they do so. If the public security organ still does not request it, the Procuratorate can directly make an arrest decision and deliver it to the public security organ for execution.
+3. **Aggravating Circumstances (Violence/Resistance):** If the thief uses violence on the spot or threatens violence to shelter the stolen goods (the check), resist arrest, or destroy evidence, they shall be convicted and punished according to the provisions of Article 263 of the law. 
+
+*(Note: While the provided text also includes specific rules about checks—such as what happens if the payee, place of payment, or place of issuance is left blank—these rules govern the validity and processing of the check itself, whereas the theft of the check is addressed under the general theft and arrest provisions.)*"|"The People's Procuratorate handles cases of reviewing and approving arrests. If it is found that a suspect should be arrested but the public security organ has not requested approval for the arrest, the People's Procuratorate should recommend the public security organ to request approval for the arrest. If the public security organ still does not request approval for the arrest, or if their reasons for not requesting approval cannot stand, the People's Procuratorate can directly make an arrest decision and deliver it to the public security organ for execution.	If the payee's name is not recorded on the check, with the issuer's authorization, it can be added later.
+
+If the place of payment is not specified on the check, the business premises of the payer shall be considered the place of payment.
+
+If the place of issuance is not specified on the check, the business premises, domicile, or habitual residence of the issuer shall be considered the place of issuance.
+
+The issuer can designate themselves as the payee on the check.	For suspects who should be arrested but have not been transferred for arrest review by the investigating department, the supervisory department of investigation should propose to the investigating department to transfer the suspects for arrest review. If the proposal is not accepted, the supervisory department of investigation may request the chief procurator to submit the decision to the procuratorial committee.	For crimes of theft, fraud, or robbery, if violence is used on the spot or threatened with violence to shelter stolen goods, resist arrest, or destroy evidence, they shall be convicted and punished according to the provisions of Article 263 of this Law.	The request for compensation shall be submitted with an application form, which should include the following details:
+
+1. Name, gender, age, occupation, and address of the victim; name, address, and position of the legal person or other organization, as well as the name and position of the legal representative or principal person in charge;
+   
+2. Specific claims, factual basis, and reasons;
+   
+3. Date of application.
+
+If the claimant encounters difficulties in writing the application, they may authorize someone else to write it on their behalf, or they may make an oral application, which should be recorded by the compensation obligation authority.
+
+If the claimant is not the victim themselves, they should explain their relationship with the victim and provide corresponding proof.
+
+When the application is submitted in person, the compensation obligation authority should issue a written certificate on the spot with the official seal of the administrative organ and the date of receipt. If the application materials are incomplete, the compensation obligation authority should inform the claimant immediately or within five days of all the corrections needed."|29109,11322,29134,55142,2380
+14|If my property is stolen by a relative/child/sibling living with me, can they be not arrested?|"Based on the laws provided, **yes, it is possible for your relative, child, or sibling to not be arrested**, provided certain conditions are met. 
+
+Here is how the provided laws apply to your situation:
+
+**1. If the act is treated as ""embezzling private property"":**
+If the amount stolen is relatively large, but the relative confesses, shows repentance, returns the stolen property (or compensates you for the loss), and **you forgive them**, the offense may not be prosecuted or their criminal punishment may be exempted. Because you are the victim, your forgiveness is a specific circumstance that allows for this leniency. If they are not prosecuted or punished, they would not be arrested.
+
+**2. If the act is treated as ""fraudulently obtaining property from close relatives"":**
+If a close relative fraudulently obtains your property and **you forgive them**, the law states that it generally may not be treated as a crime at all. If it is not treated as a crime, there are no grounds for an arrest. Even if it is deemed necessary to pursue criminal responsibility, the law mandates that the handling should be lenient. 
+
+**Summary:**
+According to the provided texts, your decision to forgive your relative plays a major role. If they admit to the crime, return your property, and you forgive them, the law allows for them to not be treated as a crime, not be prosecuted, or be exempted from criminal punishment, which effectively means they can avoid being arrested. However, if these conditions (like returning the goods and receiving your forgiveness) are not met, standard arrest procedures could still apply."|"The People's Procuratorate handles cases of reviewing and approving arrests. If it is found that a suspect should be arrested but the public security organ has not requested approval for the arrest, the People's Procuratorate should recommend the public security organ to request approval for the arrest. If the public security organ still does not request approval for the arrest, or if their reasons for not requesting approval cannot stand, the People's Procuratorate can directly make an arrest decision and deliver it to the public security organ for execution.	If the amount of embezzled public or private property is relatively large, and the offender confesses, shows repentance, returns the stolen goods or compensates for losses, and meets one of the following circumstances, the offense may not be prosecuted or the criminal punishment may be exempted; if necessary, administrative penalties may be imposed by relevant departments:
+
+1. Circumstances deserving leniency according to law;
+2. Did not participate significantly in the division of stolen goods or received only a small portion and is not the principal offender;
+3. The victim has forgiven the offender;
+4. Other circumstances where the offense is minor and does not cause significant harm.	Fraudulently obtaining property from close relatives, if forgiven by the close relatives, generally may not be treated as a crime.
+
+If it is deemed necessary to pursue criminal responsibility for fraudulently obtaining property from close relatives, specific handling should also be lenient as appropriate.	The Supreme People's Procuratorate and provincial-level People's Procuratorates, when handling cases that are directly accepted for investigation upon filing, after arresting a suspect, shall promptly transfer the arrested person to a detention center. Except in cases where notification is impossible, the investigating department shall inform the family members of the arrested person of the reasons for the arrest and the place of detention within twenty-four hours. For cases where notification is impossible, once the circumstances preventing notification are resolved, the family members should be notified immediately.	If a party initiates litigation solely to dissolve cohabitation, the people's court shall not accept it; if accepted, the lawsuit shall be dismissed by ruling.
+
+If a party initiates litigation over property division or child custody during cohabitation, the people's court shall accept it."|29109,30780,25225,29135,24626
+18|What is the punishment for copying and using someone else's communication line?|"Based on the provided text, there is no mention of the punishment for copying and using someone else's communication line. The provided laws only cover:
+1. Falsifying product origins, factory names, or quality marks.
+2. Using someone else's name or likeness in advertisements.
+3. Using, buying, selling, or forging resident identity cards.
+4. Setting up or using unauthorized radio stations or frequencies (such as ""black broadcasts"" or ""fake base stations"").
+5. Unauthorized driving of someone else's motor vehicle causing an accident.
+
+Therefore, the information needed to answer your question is not contained in the provided laws."|"Falsifying the origin of products, forging or using someone else's factory name or address, forging or using certification marks or other quality marks, shall be ordered to correct the behavior, confiscate the illegally produced or sold products, and impose a fine of an amount equivalent to or less than the value of the goods produced or sold illegally. If there are illegal gains, they shall be confiscated; in serious cases, the business license shall be revoked.	Advertisers or advertising operators who use someone else's name or likeness in advertisements must obtain their written consent beforehand; if using the name or likeness of a person without civil capacity or with restricted civil capacity, they must obtain written consent from their legal guardian beforehand.	Anyone who commits any of the following acts shall be fined from 200 yuan to 1,000 yuan by the public security organs, or detained for up to ten days, and shall be confiscated of the illegal gains if any:
+
+(1) Using someone else's resident identity card or using a fraudulently obtained resident identity card;
+
+(2) Purchasing, selling, or using forged or altered resident identity cards.
+
+Forged or altered resident identity cards and fraudulently obtained resident identity cards shall be confiscated by the public security organs.	The following situations should be considered as ""setting up or using radio stations without authorization, or using radio frequencies without authorization to disrupt radio communications order"" as stipulated in Article 288, Paragraph 1 of the Criminal Law:
+
+1. Illegally setting up pirate radio stations (hereinafter referred to as ""black broadcasts"") and using frequencies designated for broadcasting and television without authorization;
+   
+2. Illegally setting up communication base stations (hereinafter referred to as ""fake base stations""), forcefully sending messages to unspecified users, and illegally using frequencies for public mobile communications;
+
+3. Using satellite radio frequencies without authorization;
+
+4. Illegally setting up and using radio jammers;
+
+5. Other situations where radio stations are set up or used without authorization, or radio frequencies are used without authorization to disrupt radio communications order.	Without permission, driving someone else's motor vehicle and causing a traffic accident resulting in damages, the responsibility lies with the user of the motor vehicle for compensation. If the owner or manager of the motor vehicle is at fault for the occurrence of the damage, they shall bear corresponding liability for compensation, except where otherwise stipulated in this chapter."|16830,7678,2558,25648,1162
+20|Can someone be arrested for organizing or inciting minors to steal?|"Based on the provided text, there is no specific mention of whether someone can be arrested for organizing or inciting minors to steal. 
+
+The text provided covers the following:
+*   The procedural rules for the People's Procuratorate in reviewing and approving arrests.
+*   Prohibitions on selling tobacco, alcohol, or lottery tickets to minors or near schools.
+*   Prohibitions on smoking and drinking in schools.
+*   Punishments for inciting to split the country or overthrow state power (which is different from inciting minors to steal).
+*   Rules for processing the personal information of minors online.
+*   Rules for accommodation operators hosting minors.
+
+While the text explains the *process* of how the People's Procuratorate can directly make an arrest decision if the public security organ does not request it, it does not list ""organizing or inciting minors to steal"" as a specific offense. Therefore, the answer cannot be determined from the provided laws alone."|"The People's Procuratorate handles cases of reviewing and approving arrests. If it is found that a suspect should be arrested but the public security organ has not requested approval for the arrest, the People's Procuratorate should recommend the public security organ to request approval for the arrest. If the public security organ still does not request approval for the arrest, or if their reasons for not requesting approval cannot stand, the People's Procuratorate can directly make an arrest decision and deliver it to the public security organ for execution.	Around schools and kindergartens, it is forbidden to set up sales points for tobacco, alcohol, or lottery tickets. It is prohibited to sell tobacco, alcohol, or lottery tickets to minors or to pay out lottery prizes to minors. Operators of tobacco, alcohol, and lottery businesses must prominently display signs indicating that they do not sell these products to minors. If it is difficult to determine whether someone is a minor, they should be asked to show their identification.
+
+Smoking and drinking alcohol are prohibited in schools, kindergartens, and other public places where minors gather.	If someone knowingly publishes, prints, duplicates, distributes, or disseminates materials that incite to split the country, undermine national unity, or incite to overthrow the state power and overthrow the socialist system, they shall be convicted and punished in accordance with Article 103(2) or Article 105(2) of the Criminal Law for inciting to split the country or inciting to overthrow state power.	Processors handling personal information of minors through the internet must adhere to the principles of legality, legitimacy, and necessity. When processing personal information of minors under the age of fourteen, consent must be obtained from the minor's parents or other guardians, except as otherwise provided by laws and administrative regulations.
+
+If minors, parents, or other guardians request processors to correct or delete personal information of minors, the processors must promptly take measures to correct or delete it, except as otherwise provided by laws and administrative regulations.	Hotel, inn, and other accommodation operators who receive minors for lodging, or minors and adults together, should inquire about the contact information of their parents or other guardians, as well as the relationships among the guests. If they discover suspicious illegal activities, they must immediately report to the public security authorities and promptly contact the minor's parents or other guardians."|29109,13270,28274,13283,13268
+23|What is the difference between theft and robbery?|"Based on the provided text, the exact definitions of standard theft and standard robbery are not explicitly given. However, the text highlights that the key distinguishing factor that elevates a crime of theft to the level of robbery is the **use of violence or the threat of violence**. 
+
+According to the second law provided: 
+> ""For crimes of theft, fraud, or robbery, if violence is used on the spot or threatened with violence to shelter stolen goods, resist arrest, or destroy evidence, they shall be convicted and punished according to the provisions of Article 263 of this Law.""
+
+Therefore, within the context of these laws, the difference lies in the element of violence: theft becomes treated as a robbery (under Article 263) when the perpetrator uses violence or threatens violence on the spot to shelter stolen goods, resist arrest, or destroy evidence."|"Conspiring with criminals involved in theft, robbery, fraud, and plunder to conceal or disguise the proceeds and gains from such crimes shall be punished as an accomplice to theft, robbery, fraud, and plunder.	For crimes of theft, fraud, or robbery, if violence is used on the spot or threatened with violence to shelter stolen goods, resist arrest, or destroy evidence, they shall be convicted and punished according to the provisions of Article 263 of this Law.	The following actions constitute crimes and will be held criminally responsible according to law:
+
+(1) Damaging military facilities;
+
+(2) Negligently damaging military facilities, resulting in serious consequences;
+
+(3) Theft, looting, or robbery of equipment, materials, or apparatus from military facilities;
+
+(4) Disclosing military facility secrets, or providing military facility secrets to overseas institutions, organizations, or individuals through theft, espionage, bribery, or illegal means;
+
+(5) Disrupting the electromagnetic environment of military radio facilities, seriously affecting military radio communications;
+
+(6) Other serious acts that disturb the management order of military restricted areas or military management zones and endanger the security of military facilities.	Through methods such as genetic fingerprinting and other molecular markers, when identifying using comparison, if the difference in loci between the sample under examination and the control sample is less than but close to the critical value, the defendant in the infringement claim asserts that the characteristics and features of the two are different, and thus should bear the burden of proof. The People's Court may also, upon application of the parties, expand the detection loci for additional testing or extract authorized standard samples for determination, combined with other relevant factors, to make a determination.	Organizing minors to commit acts such as theft, fraud, robbery, extortion, and other violations of public order management shall be sentenced to fixed-term imprisonment of less than three years or criminal detention, in addition to a fine. If the circumstances are serious, they shall be sentenced to imprisonment of more than three years but less than seven years, along with a fine."|25344,55142,8539,23083,55134
+26|If my invoice is stolen, does it constitute a crime?|"Based on the Chinese laws provided in your prompt, there is not enough information to definitively determine whether the theft of an invoice constitutes a crime. 
+
+Here is why:
+1. **The provided theft laws focus on property damage:** The laws you provided regarding theft specifically address situations where theft causes damage to property, involves destructive means, or involves intentionally damaging property after the theft to conceal the crime or seek revenge. 
+2. **Theft thresholds are mentioned but not defined:** Provision (3) mentions that ""when the act of theft does not constitute a crime,"" implying that there are thresholds for when theft becomes a criminal offense. However, the provided text does not define what those thresholds are (such as the monetary value of the stolen item or the specific nature of the item).
+3. **Invoices are not specifically addressed:** None of the other provisions provided mention invoices, financial vouchers, or documents in the context of theft. (Provision 5 mentions forging or altering accounting vouchers and books, but this is about instruction to commit fraud/destruction, not theft).
+
+To determine if the theft of an invoice constitutes a crime under Chinese law, one would need to refer to laws outside of the provided text, specifically the thresholds for the crime of theft under the PRC Criminal Law, which generally depend on the monetary value of the stolen property or the specific circumstances of the theft."|"Theft of public or private property and causing damage to the property shall be handled according to the following provisions:
+
+(1) If destructive means are used to steal public or private property, resulting in damage to other property, the theft shall be punished more severely. If it concurrently constitutes theft and another crime, the more serious offense shall be punished more severely.
+
+(2) After committing theft, intentionally damaging other property to conceal the crime or for revenge, etc., constitutes multiple crimes of theft and the other offense, which shall be punished accordingly.
+
+(3) When the act of theft does not constitute a crime but damaging the property constitutes another crime, punishment shall be imposed for the other crime.	If a quarantine officer of the animal and plant quarantine authority abuses their authority, acts for personal gain, fabricates quarantine results, or neglects their duties resulting in delayed quarantine certification, it constitutes a criminal offense, and they shall be held criminally liable according to law; if it does not constitute a crime, administrative sanctions shall be imposed.	In the production, operation, purchase, transportation, import, or export of precursor chemicals for producing narcotics, if violating national regulations results in these chemicals flowing into illegal channels, it constitutes a crime and criminal responsibility will be pursued according to law. If the violation does not yet constitute a crime, punishment will be imposed in accordance with relevant laws and administrative regulations.	If a staff member of the registration and management authority commits bribery, abuses power, or neglects duties, constituting a crime, they shall be criminally liable according to law; if it does not yet constitute a crime, they shall be given administrative sanctions according to law.	If a person instructs or compels accounting firms, accountants, or others to forge, alter accounting vouchers or books, prepare false financial accounting reports, or conceal, intentionally destroy accounting vouchers, books, or financial accounting reports that should be preserved according to law, and this constitutes a crime, they shall be held criminally liable according to law. If it does not yet constitute a crime, a fine of not less than 5,000 yuan but not more than 50,000 yuan may be imposed. If the offender is a state functionary, their unit or relevant units shall also impose administrative sanctions such as demotion, removal from office, or dismissal according to law."|30784,15772,10234,35245,16235
+27|Does stealing and using someone else's credit card constitute a crime?|"Yes, according to the provided laws, stealing and using someone else's credit card constitutes a crime. The text explicitly states that ""Theft and use of stolen credit cards are punishable under Article 264 of this law."""|"Anyone who commits any of the following acts shall be fined from 200 yuan to 1,000 yuan by the public security organs, or detained for up to ten days, and shall be confiscated of the illegal gains if any:
+
+(1) Using someone else's resident identity card or using a fraudulently obtained resident identity card;
+
+(2) Purchasing, selling, or using forged or altered resident identity cards.
+
+Forged or altered resident identity cards and fraudulently obtained resident identity cards shall be confiscated by the public security organs.	Providing assistance such as credit cards, mobile phone cards, communication tools, communication channels, or technical support for network transmission to others who commit extortion and blackmail crimes, knowing full well their criminal activities, constitutes complicity in the crime.	If any of the following circumstances occur in credit card fraud activities, with a significant amount involved:
+
+1. Using forged credit cards or credit cards obtained by false identity, the offender shall be sentenced to imprisonment of less than five years or detention, along with a fine ranging from 20,000 to 200,000 yuan.
+   
+2. In cases of a large amount or other serious circumstances, the offender shall be sentenced to imprisonment of five to ten years, and fined between 50,000 to 500,000 yuan.
+   
+3. For especially large amounts or other particularly serious circumstances, the offender shall be sentenced to imprisonment of over ten years or life imprisonment, along with a fine of 50,000 to 500,000 yuan or confiscation of property.
+
+Specific acts considered under this include:
+
+1. Using forged credit cards or those obtained with false identity documents.
+2. Using invalidated credit cards.
+3. Misappropriating others' credit cards.
+4. Malicious overdrafts, defined as exceeding the prescribed limits or deadlines for personal gain and failing to repay even after bank demands.
+
+The theft and use of stolen credit cards are punishable under Article 264 of this law.	Theft of public or private property and causing damage to the property shall be handled according to the following provisions:
+
+(1) If destructive means are used to steal public or private property, resulting in damage to other property, the theft shall be punished more severely. If it concurrently constitutes theft and another crime, the more serious offense shall be punished more severely.
+
+(2) After committing theft, intentionally damaging other property to conceal the crime or for revenge, etc., constitutes multiple crimes of theft and the other offense, which shall be punished accordingly.
+
+(3) When the act of theft does not constitute a crime but damaging the property constitutes another crime, punishment shall be imposed for the other crime.	Advertisers or advertising operators who use someone else's name or likeness in advertisements must obtain their written consent beforehand; if using the name or likeness of a person without civil capacity or with restricted civil capacity, they must obtain written consent from their legal guardian beforehand."|2558,24161,55058,30784,7678
+28|If caught stealing by the police, how can one seek leniency in punishment?|"Based on the provided laws, if caught stealing (embezzling public or private property), a suspect can seek leniency or even exemption from criminal punishment through the following actions:
+
+1. **Voluntarily Confess and Accept Punishment:** Truthfully confess the crime, admit to the facts of the accusations, and demonstrate a willingness to accept punishment. The system of leniency for admission of guilt applies to all criminal cases at all procedural stages.
+2. **Show Repentance and Restitute:** Show repentance, return the stolen goods, or compensate for the losses.
+
+Furthermore, if the amount stolen is relatively large, and the offender has confessed, repented, and returned the stolen goods or compensated for losses, meeting **one of the following circumstances** may result in the offense not being prosecuted or criminal punishment being exempted (though administrative penalties may still apply):
+
+*   The circumstances deserve leniency according to the law.
+*   The offender did not participate significantly in the division of the stolen goods, received only a small portion, and is not the principal offender.
+*   The victim has forgiven the offender.
+*   There are other circumstances where the offense is minor and does not cause significant harm."|"Suspects or defendants who voluntarily confess their own crimes truthfully, admit to the facts of the accusations, and are willing to accept punishment, may receive lenient treatment according to the law.
+
+The system of leniency for admission of guilt and acceptance of punishment applies to all criminal cases. People's procuratorates should carry out relevant work related to admission of guilt and acceptance of punishment in all procedural stages of handling criminal cases.	For those committing the crime of bribery, they shall be sentenced to fixed-term imprisonment of less than five years or detention, and may also be fined. Those who bribe to seek undue benefits with serious circumstances, or cause significant losses to national interests, shall be sentenced to imprisonment of five to ten years, in addition to a fine. In cases of particularly serious circumstances, or causing particularly significant losses to national interests, the sentence is imprisonment of over ten years or life imprisonment, with fines or confiscation of property.
+
+Those who voluntarily confess their bribery before prosecution may receive leniency or mitigation of punishment. Among them, those committing less serious crimes, playing a key role in solving major cases, or showing significant meritorious performance, may have their punishment reduced or exempted.	If one party to a construction contract requests that the bidding documents, tender documents, and the notice of winning bid be used as the basis for settling the contract price, even if they do not match the scope of work, construction period, quality, and price specified in the contract signed by the parties, the People's Court should support this request.	If the amount of embezzled public or private property is relatively large, and the offender confesses, shows repentance, returns the stolen goods or compensates for losses, and meets one of the following circumstances, the offense may not be prosecuted or the criminal punishment may be exempted; if necessary, administrative penalties may be imposed by relevant departments:
+
+1. Circumstances deserving leniency according to law;
+2. Did not participate significantly in the division of stolen goods or received only a small portion and is not the principal offender;
+3. The victim has forgiven the offender;
+4. Other circumstances where the offense is minor and does not cause significant harm.	The notice of handling illegal acts should be implemented according to the following procedures:
+
+1. Verbally inform the person of the basic facts of the illegal act;
+2. Hear the statements and defenses of the person committing the illegal act. If the facts, reasons, or evidence presented by the person are established, they should be adopted;
+3. Prepare the notice of handling illegal acts and inform the parties to accept handling within fifteen days;
+4. The notice of handling illegal acts shall be signed by the person committing the illegal act, signed or stamped by the traffic police, and affixed with the seal of the public security traffic management department. If the party refuses to sign, the traffic police shall note this on the notice;
+5. The notice of handling illegal acts shall be delivered on the spot to the parties. If the party refuses to accept it, the traffic police shall note this on the notice, which will constitute service.
+
+Traffic police shall report the notice of handling illegal acts to the public security traffic management department of the jurisdiction within 24 hours."|25680,55283,31414,30780,19450
